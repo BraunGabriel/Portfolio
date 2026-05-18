@@ -1,9 +1,8 @@
-function Contact() {
+export default function Contact() {
   return (
-    <div>
-      <h1>Contact</h1>
-    </div>
-  )
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Get in touch with me!</p>
+    </section>
+  );
 }
-
-export default Contact
